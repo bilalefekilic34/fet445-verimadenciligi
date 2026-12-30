@@ -2,6 +2,8 @@
 
 **Data Kartalları · FET445 Veri Madenciliği**
 
+**Sunum video linki:** https://www.youtube.com/watch?v=55XUv4t0CRE
+
 > **Araştırma sorusu:** Ağ akışı istatistiklerine bakarak hangi bağlantılar saldırı trafiği olarak sınıflandırılabilir?
 
 Bu projede ağ akışlarını BENIGN (0) / Attack (1) olarak ayıran üç model kurup karşılaştırdık: Lojistik Regresyon, Random Forest ve LightGBM.
